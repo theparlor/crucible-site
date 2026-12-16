@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../crucible-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "24d4c6b",
+  "objective": "Declare the repo's class (document-shaped), add the root CONTEXT.md index, and remove the dash glyph from README.md",
+  "owned_paths": [
+    "CONTEXT.md",
+    "README.md"
+  ],
+  "started": "2026-12-16T12:26:40-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:30:33-05:00"
+}
